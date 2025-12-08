@@ -1,0 +1,8 @@
+streamlit_webrtc
+streamlit
+tensorflow
+opencv-python
+Pillow
+numpy
+requests
+gdown
